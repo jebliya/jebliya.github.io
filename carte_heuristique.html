@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carte Heuristique - Business Analyst</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #0d0410;
+            color: #fce4ec;
+            font-family: 'Inter', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+        header {
+            width: 100%;
+            padding: 30px 20px;
+            text-align: center;
+            background: rgba(45, 10, 30, 0.6);
+            border-bottom: 1px solid rgba(155, 45, 94, 0.2);
+            backdrop-filter: blur(10px);
+            box-sizing: border-box;
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin: 0;
+            background: linear-gradient(135deg, #9b2d5e, #7c3aed, #c44d8a);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        p {
+            color: #d4a0b9;
+            font-size: 1.1rem;
+            margin-top: 10px;
+        }
+        p strong {
+            color: #fce4ec;
+        }
+        .container {
+            flex: 1;
+            width: 100%;
+            max-width: 1200px;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow-x: auto;
+            box-sizing: border-box;
+        }
+        .mermaid {
+            background: rgba(45, 10, 30, 0.6);
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid rgba(155, 45, 94, 0.2);
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            box-sizing: border-box;
+        }
+        .back-btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 22px;
+            background: #9b2d5e;
+            color: #ffffff;
+            text-decoration: none;
+            border: 1px solid rgba(196, 77, 138, 0.4);
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(155, 45, 94, 0.3);
+        }
+        .back-btn:hover {
+            background: #b83770;
+            color: #ffffff;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(155, 45, 94, 0.5);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Carte Heuristique</h1>
+        <p>Métier visé : <strong>Business Analyst</strong></p>
+        <a href="index.html" class="back-btn">⬅ Retour au Portfolio</a>
+    </header>
+
+    <div class="container">
+        <div class="mermaid">
+mindmap
+  root((Business<br/>Analyst))
+    Missions
+      Analyse des besoins métier
+      Modélisation des processus
+      Rédaction de cahiers des charges
+      Interface IT et Métier
+      Pilotage de projets
+    Compétences
+      SQL et Bases de données
+      Outils BI Power BI et Tableau
+      Analyse de données
+      Gestion de projet Agile
+      UML et modélisation
+    Formations
+      BTS SIO SISR
+      Licence MIAGE
+      Master MIAGE
+    Qualités
+      Esprit analytique
+      Communication
+      Adaptabilité
+      Rigueur et organisation
+      Vision stratégique
+    Salaire
+      Junior 35k à 42k
+      Confirmé 45k à 55k
+      Sénior 60k et plus
+        </div>
+    </div>
+
+    <script type="module">
+        import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+        mermaid.initialize({ 
+            startOnLoad: true,
+            theme: 'dark',
+            fontFamily: 'Inter',
+            mindmap: {
+                padding: 15
+            }
+        });
+    </script>
+</body>
+</html>

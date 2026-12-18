@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Portfolio de Rita Rabia – Étudiante BTS SIO SISR, passionnée par la data, le management IT et le Business Analysis.">
+  <title>Rita Rabia · Portfolio BTS SIO SISR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar" aria-label="Navigation principale">
+    <a class="nav-brand" href="#hero" aria-label="Rita Rabia — accueil">
+      <span class="brand-text">RR</span>
+      <span class="brand-dot" aria-hidden="true"></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#apropos" class="nav-link">À propos</a></li>
+      <li><a href="#parcours" class="nav-link">Parcours</a></li>
+      <li><a href="#formation" class="nav-link">Formation</a></li>
+      <li><a href="#experiences" class="nav-link">Expériences</a></li>
+      <li><a href="#e5" class="nav-link">E5</a></li>
+      <li><a href="#e6" class="nav-link">E6</a></li>
+      <li><a href="#veille" class="nav-link">Veille</a></li>
+      <li><a href="#certifications" class="nav-link">Certifications</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <header class="hero" id="hero">
+    <div class="hero-grid">
+      <div class="hero-copy" data-aos>
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          Étudiante BTS SIO · Option SISR
+        </div>
+        <h1 class="hero-title">
+          <span class="title-line">Systèmes</span>
+          <span class="title-line gradient-text">&amp; réseaux</span>
+        </h1>
+        <p class="hero-subtitle">Rita Rabia — <strong>Étudiante BTS SIO SISR</strong></p>
+        <p class="hero-intro">
+          J’aime relier les systèmes informatiques aux enjeux humains, économiques et géopolitiques du numérique.
+        </p>
+        <div class="hero-interests" aria-label="Mes centres d’intérêt">
+          <span>Réseaux</span><span class="interest-flower" aria-hidden="true">✿</span>
+          <span>Économie</span><span class="interest-flower" aria-hidden="true">✿</span>
+          <span>Géopolitique</span>
+        </div>
+        <div class="hero-actions">
+          <div class="hero-document-group" role="group" aria-label="Documents de référence">
+            <div class="hero-document-heading">
+              <span>Documents de référence</span>
+              <span>PDF · 01 / 02</span>
+            </div>
+            <div class="hero-document-grid">
+              <a class="hero-document-link hero-document-primary" href="rita_rabia_cv.pdf" target="_blank"
+                rel="noopener" id="btn-cv">
+                <span class="hero-document-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M12 3v12m0 0 4-4m-4 4-4-4" />
+                    <path d="M5 15v4a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4" />
+                  </svg>
+                </span>
+                <span class="hero-document-copy"><strong>Mon CV</strong><small>Parcours et compétences</small></span>
+                <span class="hero-document-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="hero-document-link" href="fiches/grille_synthese_remplie.pdf" target="_blank" rel="noopener"
+                id="btn-synthese">
+                <span class="hero-document-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="3.5" y="3.5" width="17" height="17" rx="3" />
+                    <path d="M9 4v16M15 4v16M4 9h16M4 15h16" />
+                  </svg>
+                </span>
+                <span class="hero-document-copy"><strong>Grille de synthèse</strong><small>Épreuve E5</small></span>
+                <span class="hero-document-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+          <a class="btn btn-outline hero-explore" href="#experiences" id="btn-exp">
+            Explorer mes expériences
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg>
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-value counter" data-target="6">0</span>
+            <span class="stat-label">Fiches de mission</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-value counter" data-target="3">0</span>
+            <span class="stat-label">Certifications présentées</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-value">4</span>
+            <span class="stat-label">Langues</span>
+          </div>
+        </div>
+      </div>
+      <aside class="hero-visual" data-aos>
+        <div class="portfolio-guide">
+          <div class="guide-heading">
+            <div>
+              <span class="guide-kicker">Repères pour le jury</span>
+              <h2>Le portfolio,<br><em>en quatre repères.</em></h2>
+            </div>
+            <svg class="guide-flower" viewBox="0 0 100 112" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7">
+                <ellipse cx="50" cy="27" rx="9" ry="17" />
+                <ellipse cx="72" cy="43" rx="9" ry="17" transform="rotate(72 72 43)" />
+                <ellipse cx="64" cy="69" rx="9" ry="17" transform="rotate(144 64 69)" />
+                <ellipse cx="36" cy="69" rx="9" ry="17" transform="rotate(-144 36 69)" />
+                <ellipse cx="28" cy="43" rx="9" ry="17" transform="rotate(-72 28 43)" />
+                <circle cx="50" cy="50" r="5" />
+                <path d="M50 76c-1 13-7 22-18 29m18-23c6 4 12 4 18 2" />
+                <path d="M34 99c-1-8 2-12 8-14m18-2c-1 7 2 11 8 13" />
+              </g>
+            </svg>
+          </div>
+          <p class="guide-intro">Un parcours entre technique, curiosité et compréhension du monde qui nous entoure.</p>
+          <nav class="guide-links" aria-label="Accès direct aux rubriques principales">
+            <a class="guide-link" href="#experiences">
+              <span class="guide-index">01</span>
+              <span class="guide-link-copy"><strong>Expériences</strong><small>Stages, hackathon, service civique</small></span>
+              <span class="guide-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="guide-link guide-link-e5" href="#e5">
+              <span class="guide-index">02</span>
+              <span class="guide-link-copy">
+                <strong>E5 · Dossiers</strong>
+                <small>Stage de 1re année et alternance</small>
+                <span class="guide-preview-strip" aria-hidden="true">
+                  <img src="fiches/cover-e5-debian-migration.jpg" alt="">
+                  <img src="fiches/cover-e5-server-inventory.jpg" alt="">
+                  <img src="fiches/cover-e5-network-support.jpg" alt="">
+                  <img src="fiches/cover-e5-automated-backup.jpg" alt="">
+                </span>
+              </span>
+              <span class="guide-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="guide-link" href="#e6">
+              <span class="guide-index">03</span>
+              <span class="guide-link-copy"><strong>E6 · Projet</strong><small>Supervision Zabbix · Docker · Grafana</small></span>
+              <span class="guide-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="guide-link" href="#veille">
+              <span class="guide-index">04</span>
+              <span class="guide-link-copy"><strong>Veille technologique</strong><small>Semi-conducteurs · angle SISR</small></span>
+              <span class="guide-arrow" aria-hidden="true">↗</span>
+            </a>
+          </nav>
+          <p class="guide-note"><span aria-hidden="true">✳</span> Mon fil rouge : comprendre la technique et ce qu’elle change dans la vie réelle.</p>
+        </div>
+      </aside>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========== À PROPOS ========== -->
+    <section id="apropos" class="section">
+      <div class="container">
+        <div class="section-header" data-aos>
+          <span class="section-number">01</span>
+          <h2 class="section-title">À propos de moi</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text" data-aos>
+            <p>Depuis le lycée, j'ai toujours été attirée par l'informatique, tout en développant un intérêt fort pour
+              l'histoire, la géopolitique et la cyberpolitique. Je suis également passionnée par l'économie, un intérêt
+              que je cultive en parallèle de la géopolitique et de ma préparation à Sciences Po Paris. J'ai choisi des
+              spécialités orientées sciences humaines, puis j'ai fait une année de médecine par curiosité et goût du défi.</p>
+            <p style="margin-top:14px;">Le déclic est arrivé lors de mon stage à l'<strong>École 42</strong> en 2025.
+              J'y ai découvert un environnement technique stimulant et compris que l'informatique serait mon vrai projet
+              d'avenir. Aujourd'hui en BTS SIO SISR, je vise un parcours en <strong>Licence puis Master MIAGE</strong>
+              (Méthodes Informatiques Appliquées à la Gestion des Entreprises) pour devenir
+              <strong>Business Analyst</strong> — un métier à la croisée du management, de l'économie et de l'informatique.</p>
+          </div>
+          <div class="about-cards" data-aos>
+            <div class="info-card" id="info-objective">
+              <div class="info-icon">🎯</div>
+              <div>
+                <strong>Objectif</strong>
+                <p>Business Analyst</p>
+              </div>
+            </div>
+            <div class="info-card" id="info-formation">
+              <div class="info-icon">🎓</div>
+              <div>
+                <strong>Formation</strong>
+                <p>BTS SIO SISR → MIAGE</p>
+              </div>
+            </div>
+            <div class="info-card" id="info-langues">
+              <div class="info-icon">🌍</div>
+              <div>
+                <strong>Langues</strong>
+                <p>Français · Arabe · Anglais · Espagnol</p>
+              </div>
+            </div>
+            <div class="info-card" id="info-localisation">
+              <div class="info-icon">📍</div>
+              <div>
+                <strong>Localisation</strong>
+                <p>France · Mobilité totale</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PARCOURS ========== -->
+    <section id="parcours" class="section section-alt">
+      <div class="container">
+        <div class="section-header" data-aos>
+          <span class="section-number">02</span>
+          <h2 class="section-title">Mon Parcours</h2>
+        </div>
+        <div class="timeline" data-aos>
+          <div class="timeline-item" id="tl-lycee">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <span class="tl-year">Lycée</span>
+              <h3>Baccalauréat Général</h3>
+              <p>HGGSP, SES, option DNL · Préparation Sciences Po Paris · Intérêt marqué pour la géopolitique et le
+                numérique.</p>
+            </div>
+          </div>
+          <div class="timeline-item" id="tl-medecine">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <span class="tl-year">Après le bac</span>
+              <h3>Médecine – L'art du challenge</h3>
+              <p>Année de médecine portée par la curiosité et le goût du défi intellectuel. Une expérience qui forge la
+                rigueur.</p>
+            </div>
+          </div>
+          <div class="timeline-item" id="tl-42">
+            <div class="tl-dot tl-dot-accent"></div>
+            <div class="tl-content tl-content-accent">
+              <span class="tl-year">2025</span>
+              <h3>⚡ Déclic – École 42 Paris</h3>
+              <p>Stage décisif. Découverte du code, de la logique technique et de l'environnement professionnel IT. Le
+                tournant de mon parcours.</p>
+            </div>
+          </div>
+          <div class="timeline-item" id="tl-bts-cned">
+            <div class="tl-dot tl-dot-accent"></div>
+            <div class="tl-content tl-content-accent">
+              <span class="tl-year">2025 – 2026</span>
+              <h3>Première année de BTS SIO – CNED</h3>
+              <p>Première année de BTS Services Informatiques aux Organisations, option SISR, suivie à distance avec le
+                CNED.</p>
+            </div>
+          </div>
+          <div class="timeline-item" id="tl-insta">
+            <div class="tl-dot tl-dot-accent"></div>
+            <div class="tl-content tl-content-accent">
+              <span class="tl-year">Actuellement</span>
+              <h3>BTS SIO SISR – INSTA CFA de Paris</h3>
+              <p>Je poursuis ma formation en systèmes et réseaux à INSTA CFA de Paris, après une première année suivie au
+                CNED.</p>
+            </div>
+          </div>
+          <div class="timeline-item" id="tl-alternance">
+            <div class="tl-dot tl-dot-accent"></div>
+            <div class="tl-content tl-content-accent">
+              <span class="tl-year">2026 – 2028</span>
+              <h3>💼 Alternance – I&B Paris</h3>
+              <p>Technicienne informatique chez I&B, société de conseil en affaires et gestion, à Champigny-sur-Marne.</p>
+            </div>
+          </div>
+          <div class="timeline-item" id="tl-miage">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <span class="tl-year">Objectif</span>
+              <h3>🎓 Licence & Master MIAGE</h3>
+              <p>Poursuite d'études en MIAGE — Méthodes Informatiques Appliquées à la Gestion des Entreprises. 
+                Un parcours alliant informatique, management et économie pour devenir Business Analyst.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FORMATION ========== -->
+    <section id="formation" class="section">
+      <div class="container">
+        <div class="section-header" data-aos>
+          <span class="section-number">03</span>
+          <h2 class="section-title">Ma Formation – BTS SIO SISR</h2>
+        </div>
+        <div class="formation-grid" data-aos>
+          <div class="formation-intro">
+            <p>Le <strong>BTS Services Informatiques aux Organisations (SIO)</strong> forme des techniciens supérieurs
+              capables de répondre aux besoins informatiques des entreprises. L'option <strong>SISR (Solutions
+                d'Infrastructure, Systèmes et Réseaux)</strong> est orientée vers la gestion, la sécurisation et
+              l'optimisation des systèmes d'information.</p>
+            <p style="margin-top:12px">Après une première année suivie au CNED, je poursuis actuellement mon BTS SIO
+              SISR à <strong>INSTA CFA de Paris</strong>. La formation couvre les systèmes, les réseaux, la cybersécurité,
+              la virtualisation et le développement, avec des périodes en milieu professionnel.</p>
+          </div>
+          <div class="formation-blocks">
+            <div class="formation-block" id="fb-sisr">
+              <div class="fb-icon">🌐</div>
+              <div>
+                <strong>Systèmes &amp; Réseaux</strong>
+                <p>Administration Windows Server, Linux Debian, Active Directory, DHCP, DNS, Cisco CLI</p>
+              </div>
+            </div>
+            <div class="formation-block" id="fb-secu">
+              <div class="fb-icon">🔐</div>
+              <div>
+                <strong>Cybersécurité</strong>
+                <p>Pare-feu, sécurisation des postes, gestion des accès, sensibilisation aux risques</p>
+              </div>
+            </div>
+            <div class="formation-block" id="fb-gestion">
+              <div class="fb-icon">🖥️</div>
+              <div>
+                <strong>Gestion de parc</strong>
+                <p>OCS Inventory, GLPI, gestion des tickets d'incident, inventaire et maintenance</p>
+              </div>
+            </div>
+            <div class="formation-block" id="fb-dev">
+              <div class="fb-icon">💻</div>
+              <div>
+                <strong>Services Web &amp; BDD</strong>
+                <p>Apache 2 (Debian), MariaDB, HTML/CSS/JavaScript, Python, Bash</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== MÉTIER VISÉ ========== -->
+    <section id="metiers" class="section section-alt">
+      <div class="container">
+        <div class="section-header" data-aos>
+          <span class="section-number">04</span>
+          <h2 class="section-title">Métier Visé</h2>
+        </div>
+        <div class="metiers-grid" data-aos>
+          <article class="metier-card metier-featured" id="metier-ba">
+            <div class="metier-icon">📊</div>
+            <div class="metier-badge">Objectif principal</div>
+            <h3>Business Analyst</h3>
+            <p>Faire le pont entre les équipes métier et IT : analyser les besoins, modéliser les processus,
+              rédiger les cahiers des charges et piloter les projets de transformation digitale. Un rôle stratégique
+              à la croisée du management, de l'économie et de l'informatique.</p>
+            <div class="metier-skills">
+              <span>Analyse de données</span><span>Power BI</span><span>SQL</span><span>Gestion de projet</span><span>UML</span>
+            </div>
+            <div style="margin-top: 20px;">
+              <a href="carte_heuristique.html" target="_blank" class="btn btn-outline"
+                style="width: 100%; text-align: center; padding: 10px; font-size: 0.9rem;">🗺️ Voir la Carte
+                Heuristique</a>
+            </div>
+          </article>
+          <article class="metier-card" id="metier-parcours">
+            <div class="metier-icon">🎓</div>
+            <div class="metier-badge">Parcours envisagé</div>
+            <h3>MIAGE — Management & Informatique</h3>
+            <p>Licence puis Master MIAGE (Méthodes Informatiques Appliquées à la Gestion des Entreprises). 
+              Une formation universitaire qui allie informatique, mathématiques, économie et gestion pour 
+              former des professionnels polyvalents du numérique.</p>
+            <div class="metier-skills">
+              <span>Informatique</span><span>Économie</span><span>Management</span><span>Data</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EXPÉRIENCES & MISSIONS ========== -->
+    <section id="experiences" class="section">
+      <div class="container">
+        <div class="section-header" data-aos>
+          <span class="section-number">05</span>
+          <h2 class="section-title">Expériences & Missions</h2>
+        </div>
+
+        <div class="exp-tabs-wrapper" data-aos>
+          <div class="exp-tabs-nav">
+            <button class="exp-tab-btn active" type="button" data-exp-filter="stage" aria-pressed="true"
+              aria-controls="experienceGrid">Stages</button>
+            <button class="exp-tab-btn" type="button" data-exp-filter="hackathon" aria-pressed="false"
+              aria-controls="experienceGrid">Hackathon</button>
+            <button class="exp-tab-btn" type="button" data-exp-filter="service-civique" aria-pressed="false"
+              aria-controls="experienceGrid">Service civique</button>
+          </div>
+
+          <div class="exp-grid" id="experienceGrid">
+
+                <!-- École 42 -->
+                <article class="exp-card exp-card-featured" id="exp-42" data-exp-category="stage">
+                  <div class="exp-img-wrap">
+                    <img src="images/Ecole_42.jpeg" alt="École 42 Paris" class="exp-img zoomable"
+                      onclick="openLightbox(this, 'img')">
+                    <div class="exp-img-overlay"></div>
+                    <div class="exp-img-label">⚡ École 42 Paris</div>
+                  </div>
+                  <div class="exp-body">
+                    <div class="exp-meta">
+                      <span class="exp-type">Stage · Découverte</span>
+                      <span class="exp-date">2025</span>
+                    </div>
+                    <h3>École 42 Paris</h3>
+                    <p>Stage de découverte réalisé à l'École 42 Paris en 2025. J'y ai pratiqué le développement avec
+                      Bash, HTML, CSS et Java, ainsi que l'écriture et l'exécution de scripts Linux dans le shell.</p>
+                    <ul class="exp-list">
+                      <li>Écriture et lancement de scripts shell sous Linux</li>
+                      <li>Utilisation de commandes de navigation et de gestion de fichiers</li>
+                      <li>Découverte du développement web et de Java</li>
+                    </ul>
+                    <div class="exp-tags">
+                      <span>Bash</span><span>HTML</span><span>CSS</span><span>Java</span><span>Linux</span>
+                    </div>
+                    <div class="command-example">
+                      <strong>Exemples de commandes Linux</strong>
+                      <code>pwd&nbsp; · &nbsp;ls -la&nbsp; · &nbsp;cd&nbsp; · &nbsp;chmod +x script.sh&nbsp; · &nbsp;./script.sh</code>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="exp-card" id="exp-java" data-exp-category="stage">
+                  <div class="exp-body">
+                    <div class="exp-meta">
+                      <span class="exp-type">Stage · 1 mois</span>
+                      <span class="exp-date">Java · Cybersécurité</span>
+                    </div>
+                    <h3>Stage en Java orienté cybersécurité</h3>
+                    <p>Stage d'un mois consacré à Java et aux bases de la cybersécurité. Les notions abordées
+                      comprenaient le chiffrement et le hachage, ainsi que leur rôle dans la protection des données.</p>
+                    <ul class="exp-list">
+                      <li>Découverte de la programmation en Java</li>
+                      <li>Notions de chiffrement et de déchiffrement</li>
+                      <li>Hachage et différence entre chiffrement et empreinte numérique</li>
+                    </ul>
+                    <div class="exp-tags">
+                      <span>Java</span><span>Chiffrement</span><span>Hachage</span><span>Cybersécurité</span>
+                    </div>
+                    <div class="command-example">
+                      <strong>Repères Java</strong>
+                      <code>Cipher · chiffrement/déchiffrement<br>MessageDigest · hachage</code>
+                    </div>
+                    <a class="mission-schema-btn" href="fiches/fiche-stage-java-cyber.pdf" target="_blank"
+                      rel="noopener">📄 Voir la fiche du stage</a>
+                  </div>
+                </article>
+
+                <!-- Service Civique -->
+                <article class="exp-card" id="exp-civique" data-exp-category="service-civique">
+                  <div class="exp-img-wrap">
+                    <img src="images/Service_Civique.jpeg" alt="Service Civique" class="exp-img zoomable"
+                      onclick="openLightbox(this, 'img')">
+                    <div class="exp-img-overlay"></div>
+                    <div class="exp-img-label">🏫 Service Civique</div>
+                  </div>
+                  <div class="exp-body">
+                    <div class="exp-meta">
+                      <span class="exp-type">Service Civique</span>
+                      <span class="exp-date">2025–2026</span>
+                    </div>
+                    <h3>Service Civique – Établissement Scolaire (France)</h3>
+                    <p>Mission de service civique axée sur le numérique au sein d'un établissement scolaire.</p>
+                    <ul class="exp-list">
+                      <li>Inventaire des ordinateurs disponibles dans l'établissement</li>
+                      <li>Installation d'un outil de supervision de l'usage des postes, dans un cadre éducatif</li>
+                      <li>Sensibilisation au phishing après un courriel frauduleux visant un membre du personnel</li>
+                    </ul>
+                    <div class="exp-tags">
+                      <a href="fiches/fiche-civique-inventaire.pdf" target="_blank" rel="noopener">📄 Fiche inventaire</a>
+                      <a href="fiches/fiche-civique-supervision.pdf" target="_blank" rel="noopener">📄 Fiche supervision</a>
+                      <a href="fiches/fiche-civique-phishing.pdf" target="_blank" rel="noopener">📄 Fiche sensibilisation</a>
+                    </div>
+                    <div class="exp-tags">
+                      <span>Support IT</span><span>Réseau</span><span>Sécurité postes</span><span>Sensibilisation</span>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Hackathon -->
+                <article class="exp-card" id="exp-hackathon" data-exp-category="hackathon">
+                  <div class="exp-img-wrap">
+                    <img src="images/Hackaton.jpeg" alt="Hackathon ESISA Fès" class="exp-img zoomable"
+                      onclick="openLightbox(this, 'img')">
+                    <div class="exp-img-overlay"></div>
+                    <div class="exp-img-label">🏆 Hackathon ESISA</div>
+                  </div>
+                  <div class="exp-body">
+                    <div class="exp-meta">
+                      <span class="exp-type">Compétition</span>
+                      <span class="exp-date">2026</span>
+                    </div>
+                    <h3>Hackathon – ESISA Fès (Maroc)</h3>
+                    <p>Participation à un hackathon organisé par l'ESISA, grande école d'ingénierie orientée IA.</p>
+                    <ul class="exp-list">
+                      <li>Travail en équipe sous contrainte de temps et de ressources</li>
+                      <li>Conception et prototypage d'une solution technique innovante</li>
+                      <li>Présentation orale devant un jury de professionnels</li>
+                    </ul>
+                    <div class="exp-tags">
+                      <span>IA</span><span>Teamwork</span><span>Prototype</span><span>Présentation</span>
+                    </div>
+                  </div>
+                </article>
+
+              </div>
+            </div>
+
+      </div>
+    </section>
+
+    <!-- ========== COMPÉTENCES ========== -->
+    <section id="competences" class="section section-alt">
+      <div class="container">
+        <div class="section-header" data-aos>
+          <span class="section-number">06</span>
+          <h2 class="section-title">Compétences</h2>
+        </div>
+        <p class="skills-intro" data-aos>Les notions travaillées cette année en cours, en TP, en stage et à travers mes dossiers professionnels.</p>
+        <div class="skills-categories" data-aos>
+          <div class="skill-category">
+            <h3 class="skill-cat-title"><span class="skill-cat-icon">🖥️</span> Gestion & Support</h3>
+            <ul class="skill-list">
+              <li><strong>Gestion de parc :</strong> OCS Inventory, GLPI</li>
+              <li><strong>Support utilisateurs :</strong> traitement de tickets et diagnostic de niveau 1/2</li>
+              <li><strong>Inventaire et documentation :</strong> recensement des équipements et des services d'un serveur</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3 class="skill-cat-title"><span class="skill-cat-icon">🌐</span> Réseau (CLI)</h3>
+            <ul class="skill-list">
+              <li><strong>Équipements Cisco :</strong> premières commandes CLI sur switchs et routeurs</li>
+              <li><strong>Vérifications réseau :</strong> état des ports, VLAN et configuration des interfaces</li>
+              <li><strong>Diagnostic :</strong> adressage IP, passerelle, DNS et tests de connectivité avec ping</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3 class="skill-cat-title"><span class="skill-cat-icon">🔐</span> Système et réseau</h3>
+            <ul class="skill-list">
+              <li>Installation et configuration de base d'OS (Windows, Debian, Ubuntu)</li>
+              <li><strong>Windows Server et Active Directory :</strong> comptes, groupes, GPO, DHCP et DNS</li>
+              <li><strong>Postes Windows 11 :</strong> préparation, configuration et intégration au domaine</li>
+              <li><strong>Linux Debian :</strong> comptes, services et accès distant SSH</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3 class="skill-cat-title"><span class="skill-cat-icon">🧩</span> Virtualisation & infrastructure</h3>
+            <ul class="skill-list">
+              <li><strong>TP collectif :</strong> découverte de Proxmox et création de machines virtuelles</li>
+              <li><strong>Réseaux virtuels :</strong> bridges et communication entre machines virtuelles et poste physique</li>
+              <li><strong>pfSense :</strong> rôle de routeur/pare-feu entre les réseaux WAN et LAN, DHCP et tests de connexion</li>
+              <li><strong>Debian :</strong> configuration de deux interfaces réseau avec NetworkManager</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3 class="skill-cat-title"><span class="skill-cat-icon">🛡️</span> Sécurité & continuité</h3>
+            <ul class="skill-list">
+              <li><strong>Sécurisation Linux :</strong> durcissement des accès SSH et réduction des services exposés</li>
+              <li><strong>Sauvegardes :</strong> scripts PowerShell, stockage NAS et tests de restauration</li>
+              <li><strong>Prévention :</strong> sensibilisation au phishing et aux risques numériques</li>
+              <li><strong>Supervision :</strong> découverte d'outils de suivi des postes en contexte éducatif</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3 class="skill-cat-title"><span class="skill-cat-icon">💻</span> Développement & Web</h3>
+            <ul class="skill-list">
+              <li><strong>Services :</strong> installation d'Apache 2 et de MariaDB sur Debian</li>
+              <li><strong>Web :</strong> bases de HTML, CSS et JavaScript</li>
+              <li><strong>Programmation et scripts :</strong> premières réalisations en Java, Bash et Python</li>
+              <li><strong>Java et sécurité :</strong> découverte du chiffrement et du hachage</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CERTIFICATIONS ========== -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-header" data-aos>
+          <span class="section-number">07</span>
+          <h2 class="section-title">Certifications</h2>
+        </div>
+        <div class="cert-grid" data-aos>
+          <a class="cert-card" id="cert-senscyber" href="https://www.cybermalveillance.gouv.fr/sens-cyber/apprendre" target="_blank" rel="noopener" aria-label="Ouvrir la formation SensCyber sur le site officiel">
+            <div class="cert-header">
+              <div class="cert-badge cert-badge-image">
+                <img src="images/cert-senscyber.png" alt="Logo SensCyber">
+              </div>
+              <span class="cert-status cert-done">Obtenu</span>
+            </div>
+            <h3>SensCyber</h3>
+            <p class="cert-org">ANSSI / Cybermalveillance.gouv.fr</p>
+            <ul class="cert-topics">
+              <li><strong>Comprendre les menaces :</strong> hameçonnage, piratage de compte et rançongiciel, leurs risques et les premiers réflexes en cas d'incident.</li>
+              <li><strong>Agir au quotidien :</strong> sécuriser ses comptes, ses appareils mobiles et ses usages sur les réseaux sociaux.</li>
+              <li><strong>Séparer les usages :</strong> adopter de bonnes pratiques pour protéger ses activités personnelles et professionnelles.</li>
+              <li><strong>Transmettre :</strong> sensibiliser son entourage et connaître les acteurs et références nationales en cybersécurité.</li>
+            </ul>
+            <span class="cert-note">Attestation à ajouter</span>
+          </a>
+          <a class="cert-card" id="cert-cnil" href="https://www.cnil.fr/fr/les-cnil-en-pratique" target="_blank" rel="noopener" aria-label="Ouvrir les ressources CNIL sur le site officiel">
+            <div class="cert-header">
+              <div class="cert-badge cert-badge-image">
+                <img src="images/cert-cnil.png" alt="Logo CNIL">
+              </div>
+              <span class="cert-status cert-done">Obtenu</span>
+            </div>
+            <h3>CNIL – Protection des données</h3>
+            <p class="cert-org">CNIL</p>
+            <ul class="cert-topics">
+              <li><strong>RGPD et notions clés :</strong> donnée personnelle, traitement et droits des personnes.</li>
+              <li><strong>Principes de protection :</strong> finalité, minimisation, durée de conservation et sécurité des données.</li>
+              <li><strong>Responsabilités :</strong> rôles et obligations des acteurs qui traitent les données.</li>
+              <li><strong>Conformité :</strong> rôle du DPO et outils pour organiser la protection des données.</li>
+              <li><strong>Contextes étudiés :</strong> collectivités territoriales, travail et données personnelles.</li>
+            </ul>
+            <span class="cert-note">Attestation à ajouter</span>
+          </a>
+          <a class="cert-card" id="cert-anssi" href="https://secnumacademie.gouv.fr/" target="_blank" rel="noopener" aria-label="Ouvrir SecNumAcadémie sur le site officiel ANSSI">
+            <div class="cert-header">
+              <div class="cert-badge cert-badge-image">
+                <img src="images/cert-anssi.png" alt="Logo ANSSI">
+              </div>
+              <span class="cert-status cert-done">Obtenu</span>
+            </div>
+            <h3>ANSSI – Sécurité numérique</h3>
+            <p class="cert-org">ANSSI</p>
+            <ul class="cert-topics">
+              <li><strong>Authentification :</strong> protéger ses comptes avec des mots de passe robustes et une authentification renforcée.</li>
+              <li><strong>Postes et logiciels :</strong> mises à jour, verrouillage de session et limitation des risques sur son appareil.</li>
+              <li><strong>Navigation et messagerie :</strong> repérer les liens, pièces jointes et sites suspects.</li>
+              <li><strong>Données :</strong> protéger ses fichiers et prévoir des sauvegardes.</li>
+              <li><strong>Mobilité et usages :</strong> adopter des précautions lors des déplacements et des connexions à distance.</li>
+            </ul>
+            <span class="cert-note">Attestation à ajouter</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== VEILLE INFORMATIONNELLE ========== -->
+    <section id="veille" class="section section-alt">
+      <div class="container">
+        <div class="section-header" data-aos>
+          <span class="section-number">08</span>
+          <h2 class="section-title">Veille · Semi-conducteurs</h2>
+        </div>
+        <article class="veille-card" id="veille-semi-conducteurs" data-aos>
+          <header class="veille-hero">
+            <div class="veille-hero-copy">
+              <span class="veille-index">VEILLE TECHNOLOGIQUE · BTS SIO SISR</span>
+              <h3>Les semi-conducteurs,<br>au cœur des infrastructures</h3>
+              <p>Leur disponibilité et leur coût influencent l'acquisition et le renouvellement des équipements informatiques.</p>
+              <div class="veille-hero-meta">
+                <span>3 axes de surveillance</span>
+                <span>Articles de presse analysés</span>
+              </div>
+            </div>
+            <div class="veille-chip-visual" aria-hidden="true">
+              <span class="veille-chip-orbit"></span>
+              <svg class="veille-chip-svg" viewBox="0 0 180 180" fill="none">
+                <g stroke="currentColor" stroke-width="2">
+                  <path d="M56 24v18m22-18v18m22-18v18m22-18v18M56 138v18m22-18v18m22-18v18m22-18v18M24 56h18m-18 22h18m-18 22h18m-18 22h18m96-64h18m-18 22h18m-18 22h18m-18 22h18"/>
+                  <rect x="42" y="42" width="96" height="96" rx="18"/>
+                  <rect x="57" y="57" width="66" height="66" rx="10" opacity=".55"/>
+                </g>
+                <path d="M77 106V74h9l8 13 8-13h9v32h-9V89l-8 12-8-12v17h-9Z" fill="currentColor"/>
+              </svg>
+              <span class="veille-chip-caption">COMPOSANT · INFRASTRUCTURE</span>
+            </div>
+            <div class="veille-flow" aria-label="De la puce aux services informatiques">
+              <span><small>01</small>Puce</span>
+              <span class="veille-flow-arrow" aria-hidden="true">→</span>
+              <span><small>02</small>Serveur</span>
+              <span class="veille-flow-arrow" aria-hidden="true">→</span>
+              <span><small>03</small>Réseau</span>
+              <span class="veille-flow-arrow" aria-hidden="true">→</span>
+              <span><small>04</small>Service</span>
+            </div>
+          </header>
+
+          <div class="veille-layout">
+            <section class="veille-watch">
+              <span class="veille-index">02 / SURVEILLER</span>
+              <h3>Axes de surveillance</h3>
+              <ul>
+                <li>Les décisions de l'Union européenne concernant la production de puces et la chaîne d'approvisionnement.</li>
+                <li>Les risques de retard ou de disponibilité des composants pour les serveurs et équipements réseau.</li>
+                <li>Les conséquences pour le SISR : planification du renouvellement, compatibilité du matériel et continuité de service.</li>
+              </ul>
+            </section>
+          </div>
+
+          <div class="veille-analysis">
+            <strong>PROBLÉMATIQUE · BTS SIO SISR</strong>
+            <p>Comment les tensions sur l'approvisionnement en semi-conducteurs peuvent-elles influencer le coût, le
+              renouvellement et la disponibilité des serveurs et équipements réseau d'une organisation ?</p>
+          </div>
+
+          <section class="veille-articles" aria-labelledby="veille-articles-title">
+            <header class="veille-articles-heading">
+              <div>
+                <span class="veille-index">03 / ARTICLES ANALYSÉS</span>
+                <h3 id="veille-articles-title">De la pénurie de composants au budget informatique</h3>
+                <p>Analyse des effets sur les achats, les prix et le renouvellement du matériel.</p>
+              </div>
+              <a class="veille-latest-link"
+                href="https://news.google.com/search?q=%22semi-conducteurs%22%20%28p%C3%A9nurie%20OR%20approvisionnement%20OR%20puces%29%20serveurs%20r%C3%A9seaux&amp;hl=fr&amp;gl=FR&amp;ceid=FR%3Afr"
+                target="_blank" rel="noopener">Consulter les derniers résultats <span aria-hidden="true">↗</span></a>
+            </header>
+            <div class="veille-article-grid">
+              <article class="veille-article">
+                <div class="veille-article-meta">
+                  <span class="veille-article-index">01</span>
+                  <span class="veille-article-angle">Coût des serveurs</span>
+                  <time datetime="2026-11-23">23 nov. 2026</time>
+                </div>
+                <h4>AI server OEMs hiking prices by 45% as memory shortage bites: report</h4>
+                <p class="veille-article-source">SDxCentral</p>
+                <p>L'article rapporte une hausse des tarifs de certains serveurs liée aux tensions sur la mémoire. Pour une organisation, cela peut alourdir le budget d'acquisition et modifier le calendrier de renouvellement.</p>
+                <a class="veille-article-link"
+                  href="https://news.google.com/rss/articles/CBMioAFBVV95cUxNb0VyNlRHLTRQT1FlTnRJdkRySEl2WDl5ZV8wTHRDSUlWUHRIU0dYNHhNMXZiWmtSX2FYQ1ZndG0tMHBWNXd0ak1zQ3hlSkhFSHRyTTA4YUkwQ3BoYnRObFVseEdZTXNJNW5nVUJGdnVOQVVQUEZIVzNlNFlOS193NnVLUE0ycXFNXzZhWGx2Y0lVSEpHZ1cwMGpTQzNVbmxo?oc=5"
+                  target="_blank" rel="noopener">Lire l'article <span aria-hidden="true">↗</span></a>
+              </article>
+              <article class="veille-article">
+                <div class="veille-article-meta">
+                  <span class="veille-article-index">02</span>
+                  <span class="veille-article-angle">Budget des entreprises</span>
+                  <time datetime="2026-01-29">29 janv. 2026</time>
+                </div>
+                <h4>« On ne peut pas encaisser ça tout seul » : la hausse des composants mémoire touche aussi les entreprises françaises</h4>
+                <p class="veille-article-source">L'Usine Nouvelle</p>
+                <p>La hausse des composants mémoire se répercute sur les organisations qui achètent ou renouvellent des équipements. Elle invite à anticiper les coûts et à comparer les besoins avant un remplacement.</p>
+                <a class="veille-article-link"
+                  href="https://news.google.com/rss/articles/CBMizAJBVV95cUxPcUNycEJ3NnpEYVNsQnQyNGl0SHkyLUN0UkV1SnM1SXhtWThYVFdvRnpSYUFyQ2NIYUVsSEppS2pOVmVEb2c5UWFsc3FXSG5YcVlhblZTZmpWQUhudVRhaFdoMjFnR19pbVJQNTRrS2lSWVUtb0s4MFdaVlBUdzctazNHRnZQZEMxMkFSZGhZYTltWjNGVlA0SGJrbzFKRGJYNFVBRERqajlxeTd5MnMwRmM4NGpvRmkzQVItSXZhd21Jb3VWNndtNVZ5Y2ZtakNMMGJhOWhwVUJES2kybC1WWXVvczBWQ0M1Q1Fxd3FZMWNQdllGdkRpdC15VzhKeXkzVVplSXEwcmdEQk9vVVV5S1Z4eU5uNXRlMjFWVkg3MGJ0Nkx4UHBVVW1SdW50MEsxTm9vX1NYTXZDLXdrMXY3MDFnUEFJbXZGSEhBWA?oc=5"
+                  target="_blank" rel="noopener">Lire l'article <span aria-hidden="true">↗</span></a>
+              </article>
+              <article class="veille-article">
+                <div class="veille-article-meta">
+                  <span class="veille-article-index">03</span>
+                  <span class="veille-article-angle">Demande des data centers</span>
+                  <time datetime="2026-11-11">11 nov. 2026</time>
+                </div>
+                <h4>Memory price skyrockets as demand for AI data centers drives 369% year-over-year surge</h4>
+                <p class="veille-article-source">TechRadar</p>
+                <p>L'article relie la forte demande des centres de données d'IA à la hausse du prix de la mémoire. Cette concurrence pour les composants peut peser sur le coût et la disponibilité du matériel informatique.</p>
+                <a class="veille-article-link"
+                  href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQmNaRUlaUnZza01WQ0IxSDNqWjk3Z1U0VUJOeU5MY0EzSXZvZTRETDFNYi13OVpzdnZubGlnZzM3MjhFQzhfSzZaMzBXZmVpZGM4MHRseXlob015VGRBUWlDQ0VNeFVPdUg4MTA5YU1heG4taTVyVlBNanFJZGg4TjlCWE5oNGRvaFFLSExmNEZxaTZmN2dhSEtpb1luZFZFSi1URUE3YVRLd0RzUzFGZHhrWlhOd1BTWTRwWU1LTHI?oc=5"
+                  target="_blank" rel="noopener">Lire l'article <span aria-hidden="true">↗</span></a>
+              </article>
+            </div>
+          </section>
+
+          <div class="veille-topics" aria-label="Thèmes suivis">
+            <span>Semi-conducteurs</span>
+            <span>Serveurs</span>
+            <span>Réseaux</span>
+            <span>Continuité de service</span>
+            <span>Chips Act</span>
+          </div>
+
+          <div class="veille-resources">
+            <div class="veille-resources-heading">
+              <span class="veille-index">04 / SOURCES</span>
+              <h3>Sources de référence</h3>
+            </div>
+            <div class="veille-sources">
+              <a href="https://digital-strategy.ec.europa.eu/en/policies/european-chips-act" target="_blank"
+                rel="noopener" class="veille-source-link"><span>Commission européenne</span><strong>European Chips Act</strong><span aria-hidden="true">↗</span></a>
+              <a href="https://digital-strategy.ec.europa.eu/fr/policies/chips-act-2" target="_blank"
+                rel="noopener" class="veille-source-link"><span>Commission européenne</span><strong>Règlement sur les semi-conducteurs 2.0</strong><span aria-hidden="true">↗</span></a>
+              <a href="https://www.europarl.europa.eu/topics/en/article/20230831STO04505/european-chips-act-the-eu-s-plan-to-overcome-semiconductor-shortage"
+                target="_blank" rel="noopener" class="veille-source-link"><span>Parlement européen</span><strong>Comprendre le Chips Act</strong><span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+
+          <div class="veille-alert">
+            <div>
+              <span class="veille-index">05 / SUIVI AUTOMATISÉ</span>
+              <h3>Alerte e-mail</h3>
+              <p>Google Alerts peut envoyer un e-mail lorsque de nouvelles pages correspondant à la recherche sont
+                repérées. Après connexion au compte choisi, sélectionner la fréquence « Au fur et à mesure » puis valider
+                la création de l'alerte. L'adresse e-mail n'est pas enregistrée ni affichée dans ce portfolio.</p>
+              <code>("semi-conducteurs" OR puces OR "Chips Act") (serveurs OR réseau OR infrastructure)</code>
+            </div>
+            <a class="veille-alert-button"
+              href="https://www.google.com/alerts?hl=fr&amp;gl=FR&amp;ceid=FR%3Afr&amp;q=%28%22semi-conducteurs%22%20OR%20puces%20OR%20%22Chips%20Act%22%29%20%28serveurs%20OR%20r%C3%A9seau%20OR%20infrastructure%29"
+              target="_blank" rel="noopener">Configurer l'alerte <span>↗</span></a>
+          </div>
+          <p class="veille-limit">Cette alerte porte sur les nouveaux résultats indexés par Google ; elle ne détecte pas
+            systématiquement chaque modification d'un article déjà publié.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== ÉPREUVE E5 ========== -->
+    <section id="e5" class="section">
+      <div class="container">
+        <div class="section-header" data-aos>
+          <span class="section-number">E5</span>
+          <h2 class="section-title">Dossiers professionnels</h2>
+        </div>
+        <p class="section-intro" data-aos>
+          Six dossiers illustrés, résumés par mission, contexte et outils. Les études de cas restent distinguées des missions réalisées.
+        </p>
+        <a class="e5-overview-link" href="fiches/grille_synthese_remplie.pdf" target="_blank" rel="noopener">
+          Télécharger la grille de synthèse <span aria-hidden="true">↗</span>
+        </a>
+        <nav class="e5-nav" aria-label="Rubriques E5">
+          <a href="#e5-stage">01 · Stage de 1re année</a>
+          <a href="#e5-alternance">02 · Alternance</a>
+        </nav>
+
+        <section class="e5-group" id="e5-stage">
+          <header class="e5-group-heading">
+            <span class="e5-label">E5 / 01</span>
+            <h3>Stage de 1re année</h3>
+            <p>Académie · Infrastructure et sécurité Linux · 2025 · 1 mois</p>
+          </header>
+          <div class="e5-grid">
+            <article class="e5-fiche">
+              <figure class="e5-art" aria-hidden="true">
+                <img src="fiches/cover-e5-linux-hardening.jpg" alt="Première page du dossier de durcissement d'un serveur Linux" loading="lazy" decoding="async">
+                <span class="e5-art-index">01 / 06</span>
+              </figure>
+              <span class="e5-status">Mission de stage · 1re année</span>
+              <h4>Durcissement d'un serveur Linux</h4>
+              <dl class="e5-rubrics">
+                <div><dt>Contexte</dt><dd>Académie · stage de 1re année, pendant un mois.</dd></div>
+                <div><dt>Mission</dt><dd>Sécuriser les accès et réduire les services exposés.</dd></div>
+                <div><dt>Outils</dt><dd>Linux · SSH · filtrage.</dd></div>
+              </dl>
+              <a class="e5-document" href="fiches/Dossier_E5_Durcissement_serveur_Linux_Rita_Rabia.pdf" target="_blank" rel="noopener">Ouvrir le dossier complet E5 <span>↗</span></a>
+            </article>
+
+            <article class="e5-fiche e5-case-study">
+              <figure class="e5-art" aria-hidden="true">
+                <img src="fiches/cover-e5-debian-migration.jpg" alt="Première page du dossier E5 de préparation d'une migration Debian" loading="lazy" decoding="async">
+                <span class="e5-art-index">02 / 06</span>
+              </figure>
+              <span class="e5-status">Étude de cas · non réalisée en stage</span>
+              <h4>Préparer une migration Debian</h4>
+              <dl class="e5-rubrics">
+                <div><dt>Contexte</dt><dd>Étude de cas à partir du serveur Debian 8 de l'Académie.</dd></div>
+                <div><dt>Mission</dt><dd>Préparer une migration vers Debian 13, avec tests et retour arrière.</dd></div>
+                <div><dt>Démarche</dt><dd>Inventaire · sauvegarde · compatibilité.</dd></div>
+              </dl>
+              <a class="e5-document" href="fiches/Dossier_E5_Migration_Debian_Rita_Rabia.pdf" target="_blank" rel="noopener">Ouvrir le dossier E5 (étude de cas) <span>↗</span></a>
+            </article>
+
+            <article class="e5-fiche e5-case-study">
+              <figure class="e5-art" aria-hidden="true">
+                <img src="fiches/cover-e5-server-inventory.jpg" alt="Première page du dossier E5 d'inventaire d'un serveur Linux" loading="lazy" decoding="async">
+                <span class="e5-art-index">03 / 06</span>
+              </figure>
+              <span class="e5-status">Étude de cas · non réalisée en stage</span>
+              <h4>Inventaire et documentation d'un serveur Linux</h4>
+              <dl class="e5-rubrics">
+                <div><dt>Contexte</dt><dd>Étude de cas sur une VM Debian 12 personnelle.</dd></div>
+                <div><dt>Mission</dt><dd>Créer une fiche d'inventaire datée et maintenable.</dd></div>
+                <div><dt>Outils</dt><dd>Script Bash · collecte en lecture seule.</dd></div>
+              </dl>
+              <a class="e5-document" href="fiches/Dossier_E5_Inventaire_serveur_Rita_Rabia.pdf" target="_blank" rel="noopener">Ouvrir le dossier E5 (étude de cas) <span>↗</span></a>
+            </article>
+          </div>
+        </section>
+
+        <section class="e5-group" id="e5-alternance">
+          <header class="e5-group-heading">
+            <span class="e5-label">E5 / 02</span>
+            <h3>Alternance</h3>
+            <p>I&amp;B · Technicienne informatique · Champigny-sur-Marne · 2026–2028</p>
+          </header>
+          <div class="e5-grid">
+            <article class="e5-fiche">
+              <figure class="e5-art" aria-hidden="true">
+                <img src="fiches/cover-e5-workstation-deployment.jpg" alt="Première page du dossier de déploiement Windows 11" loading="lazy" decoding="async">
+                <span class="e5-art-index">04 / 06</span>
+              </figure>
+              <span class="e5-status">Postes de travail</span>
+              <h4>Déploiement et configuration de postes</h4>
+              <dl class="e5-rubrics">
+                <div><dt>Mission</dt><dd>Préparer les postes de travail des utilisateurs.</dd></div>
+                <div><dt>Actions</dt><dd>Windows 11 · domaine · logiciels métier.</dd></div>
+                <div><dt>Outils</dt><dd>Active Directory · comptes · GPO.</dd></div>
+              </dl>
+              <a class="e5-document" href="fiches/Dossier_E5_Deploiement_poste_Windows11_Rita_Rabia.pdf" target="_blank" rel="noopener">Ouvrir le dossier complet E5 <span>↗</span></a>
+            </article>
+
+            <article class="e5-fiche">
+              <figure class="e5-art" aria-hidden="true">
+                <img src="fiches/cover-e5-network-support.jpg" alt="Première page du dossier E5 de diagnostic réseau et support utilisateurs" loading="lazy" decoding="async">
+                <span class="e5-art-index">05 / 06</span>
+              </figure>
+              <span class="e5-status">Mission d'alternance</span>
+              <h4>Diagnostic réseau et support utilisateurs</h4>
+              <dl class="e5-rubrics">
+                <div><dt>Contexte</dt><dd>I&amp;B Paris · novembre–décembre 2026.</dd></div>
+                <div><dt>Mission</dt><dd>Support N1/N2, diagnostic, résolution ou escalade.</dd></div>
+                <div><dt>Outils</dt><dd>GLPI · switch · Wi-Fi · DHCP/DNS.</dd></div>
+              </dl>
+              <a class="e5-document" href="fiches/Dossier_E5_Support_reseau_Rita_Rabia.pdf" target="_blank" rel="noopener">Ouvrir le dossier complet E5 <span>↗</span></a>
+            </article>
+
+            <article class="e5-fiche">
+              <figure class="e5-art" aria-hidden="true">
+                <img src="fiches/cover-e5-automated-backup.jpg" alt="Première page du dossier E5 d'automatisation et de contrôle des sauvegardes" loading="lazy" decoding="async">
+                <span class="e5-art-index">06 / 06</span>
+              </figure>
+              <span class="e5-status">Mission d'alternance</span>
+              <h4>Automatisation et contrôle des sauvegardes</h4>
+              <dl class="e5-rubrics">
+                <div><dt>Contexte</dt><dd>I&amp;B Paris · novembre–décembre 2026.</dd></div>
+                <div><dt>Mission</dt><dd>Sauvegarder les partages vers un NAS et tester la restauration.</dd></div>
+                <div><dt>Outils</dt><dd>PowerShell · Robocopy · Planificateur · NAS.</dd></div>
+              </dl>
+              <a class="e5-document" href="fiches/Dossier_E5_Sauvegardes_Rita_Rabia.pdf" target="_blank" rel="noopener">Ouvrir le dossier complet E5 <span>↗</span></a>
+            </article>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ========== ÉPREUVE E6 ========== -->
+    <section id="e6" class="section section-alt">
+      <div class="container">
+        <div class="section-header" data-aos>
+          <span class="section-number">E6</span>
+          <h2 class="section-title">Projet de réalisation professionnelle</h2>
+        </div>
+        <article class="e6-card" data-aos>
+          <span class="e5-label">Réalisation n°1 · Novembre–décembre 2026</span>
+          <h3>Plateforme de supervision, d’alerte et de sauvegarde</h3>
+          <p>Mise en place d’une solution Docker intégrant Zabbix, Grafana, PostgreSQL, Mailpit et Nginx pour
+            superviser un poste Windows, une VM Debian, un conteneur Linux et un service web.</p>
+          <dl class="e6-facts">
+            <div>
+              <dt>Contexte</dt>
+              <dd>Atelier Numérik · maquette de 25 salariés</dd>
+            </div>
+            <div>
+              <dt>Architecture</dt>
+              <dd>Docker Compose · VMware · WSL 2 · réseau NAT</dd>
+            </div>
+            <div>
+              <dt>Résultats</dt>
+              <dd>Alertes e-mail · tableau Grafana · sauvegarde PostgreSQL</dd>
+            </div>
+          </dl>
+          <div class="exp-tags">
+            <span>Zabbix 7.0</span>
+            <span>Grafana</span>
+            <span>Docker</span>
+            <span>Debian 12</span>
+            <span>PowerShell</span>
+          </div>
+          <a class="e5-document" href="fiches/Dossier_E6_Supervision_Rita_Rabia_v4.pdf" target="_blank" rel="noopener">
+            Ouvrir le dossier complet E6 <span aria-hidden="true">↗</span>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header" data-aos>
+          <span class="section-number">09</span>
+          <h2 class="section-title">Contact</h2>
+        </div>
+        <div class="contact-grid" data-aos>
+          <div class="contact-info">
+            <p class="contact-intro">Vous avez un projet, une opportunité de stage ou d'alternance ? N'hésitez pas à me
+              contacter !</p>
+            <div class="contact-links">
+              <a href="rita_rabia_cv.pdf" target="_blank" class="contact-link" id="contact-cv">
+                <span class="contact-link-icon">📄</span>
+                Télécharger mon CV
+              </a>
+              <a href="https://linkedin.com/in/rita-rabia-aa9246355" target="_blank" rel="noopener"
+                class="contact-link contact-link-linkedin" id="contact-linkedin">
+                <span class="contact-link-icon">💼</span>
+                LinkedIn · Rita Rabia
+              </a>
+              <a href="https://github.com/jebliya" target="_blank" rel="noopener"
+                class="contact-link contact-link-github" id="contact-github">
+                <span class="contact-link-icon">💻</span>
+                GitHub · jebliya
+              </a>
+            </div>
+          </div>
+          <!-- FORMULAIRE DE CONTACT FONCTIONNEL VIA FORMSUBMIT -->
+          <form class="contact-form" action="https://formsubmit.co/rita.rabia5@gmail.com" method="POST"
+            id="contactForm">
+            <input type="hidden" name="_subject" value="Nouveau message depuis ton Portfolio !">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="box">
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="f-name">Nom</label>
+                <input type="text" id="f-name" name="Nom" placeholder="Votre nom" required>
+              </div>
+              <div class="form-group">
+                <label for="f-email">Email</label>
+                <input type="email" id="f-email" name="Email" placeholder="votre@email.com" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="f-subject">Objet</label>
+              <input type="text" id="f-subject" name="Objet" placeholder="Sujet de votre message">
+            </div>
+            <div class="form-group">
+              <label for="f-message">Message</label>
+              <textarea id="f-message" name="Message" rows="5" placeholder="Votre message..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="btn-send">
+              Envoyer le message
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="22" y1="2" x2="11" y2="13" />
+                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+              </svg>
+            </button>
+            <div id="form-success" class="form-success hidden">✅ Le message va être envoyé ! (Vérifiez votre boîte
+              mail pour la première activation)</div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">Rita Rabia</div>
+      <div class="footer-socials">
+        <a href="https://linkedin.com/in/rita-rabia-aa9246355" target="_blank" rel="noopener"
+          id="footer-linkedin">LinkedIn</a>
+        <span>·</span>
+        <a href="https://github.com/jebliya" target="_blank" rel="noopener" id="footer-github">GitHub</a>
+      </div>
+      <p class="footer-sub">BTS SIO SISR · Business Analyst · MIAGE</p>
+      <p class="footer-copy">© 2026 · Rita Rabia</p>
+    </div>
+  </footer>
+
+  <!-- ========== LIGHTBOX ========== -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox(event)">
+    <span class="lightbox-close" onclick="closeLightbox(event)">&times;</span>
+    <img id="lightbox-img" class="lightbox-content" src="" alt="Zoom" style="display:none;">
+    <video id="lightbox-video" class="lightbox-content" controls style="display:none;">
+      <source src="" type="video/mp4">
+    </video>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
