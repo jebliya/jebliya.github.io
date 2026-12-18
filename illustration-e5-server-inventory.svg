@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Inventaire d'un serveur avec une liste de contrôle</title>
+  <rect width="640" height="360" rx="28" fill="#F3EDF8"/>
+  <circle cx="112" cy="78" r="43" fill="#E6D9F0"/>
+  <path d="M68 299h506" stroke="#C6B3D5" stroke-width="4" stroke-linecap="round"/>
+  <rect x="105" y="66" width="218" height="230" rx="17" fill="#FFFCFF" stroke="#3C2B4D" stroke-width="8"/>
+  <g fill="#EEE7F4" stroke="#8A70A4" stroke-width="4">
+    <rect x="128" y="91" width="172" height="48" rx="9"/>
+    <rect x="128" y="153" width="172" height="48" rx="9"/>
+    <rect x="128" y="215" width="172" height="56" rx="9"/>
+  </g>
+  <g fill="#8361A4"><circle cx="150" cy="115" r="6"/><circle cx="150" cy="177" r="6"/><circle cx="150" cy="241" r="6"/></g>
+  <g stroke="#9D88B0" stroke-width="4" stroke-linecap="round"><path d="M171 115h104M171 177h104M171 241h104M171 255h75"/></g>
+  <rect x="363" y="92" width="175" height="196" rx="16" fill="#E5D8F0" stroke="#755695" stroke-width="7"/>
+  <rect x="393" y="73" width="115" height="38" rx="12" fill="#8361A4"/>
+  <g fill="#FFFCFF" stroke="#8361A4" stroke-width="4">
+    <rect x="389" y="133" width="25" height="25" rx="6"/>
+    <rect x="389" y="183" width="25" height="25" rx="6"/>
+    <rect x="389" y="233" width="25" height="25" rx="6"/>
+  </g>
+  <g fill="none" stroke="#694A86" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m395 145 6 6 11-13m-17 63 6 6 11-13m-17 63 6 6 11-13"/>
+    <path d="M430 145h77M430 195h77M430 245h77"/>
+  </g>
+  <path d="M509 289c17-5 27-16 32-32" fill="none" stroke="#B38BCB" stroke-width="5" stroke-linecap="round"/>
+</svg>

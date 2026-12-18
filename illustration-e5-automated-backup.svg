@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Sauvegarde automatisée vers un stockage réseau</title>
+  <rect width="640" height="360" rx="28" fill="#F4EEF9"/>
+  <circle cx="323" cy="180" r="125" fill="#ECE2F4"/>
+  <path d="M62 298h516" stroke="#C6B3D5" stroke-width="4" stroke-linecap="round"/>
+  <rect x="92" y="104" width="170" height="162" rx="18" fill="#FFFCFF" stroke="#3C2B4D" stroke-width="8"/>
+  <rect x="112" y="125" width="130" height="43" rx="9" fill="#E9DFF2" stroke="#8361A4" stroke-width="4"/>
+  <rect x="112" y="184" width="130" height="58" rx="9" fill="#E9DFF2" stroke="#8361A4" stroke-width="4"/>
+  <g fill="#8361A4"><circle cx="133" cy="147" r="6"/><circle cx="133" cy="207" r="6"/></g>
+  <g stroke="#9B83AE" stroke-width="4" stroke-linecap="round"><path d="M153 147h69m-69 60h69m-69 15h48"/></g>
+  <path d="M311 120a91 91 0 0 1 152 39" fill="none" stroke="#8361A4" stroke-width="10" stroke-linecap="round"/>
+  <path d="m449 143 18 20 24-14" fill="none" stroke="#8361A4" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M469 223a91 91 0 0 1-152-39" fill="none" stroke="#B38BCB" stroke-width="10" stroke-linecap="round"/>
+  <path d="m331 200-18-20-24 14" fill="none" stroke="#B38BCB" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M362 146c-18 0-30 13-30 29 0 17 13 29 31 29h61c17 0 29-11 29-27 0-15-11-27-27-28-7-19-24-31-45-31-16 0-30 10-37 28z" fill="#FFFCFF" stroke="#755695" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M392 151v29m-12-12 12 12 13-15" fill="none" stroke="#755695" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="525" cy="80" r="9" fill="#B995D0"/>
+  <circle cx="550" cy="102" r="5" fill="#D8B9E6"/>
+</svg>

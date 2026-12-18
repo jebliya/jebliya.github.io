@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Migration entre deux serveurs</title>
+  <rect width="640" height="360" rx="28" fill="#F4EEF9"/>
+  <circle cx="318" cy="180" r="126" fill="#EEE5F5"/>
+  <path d="M64 298h512" stroke="#C6B3D5" stroke-width="4" stroke-linecap="round"/>
+  <rect x="74" y="92" width="176" height="190" rx="17" fill="#FFFCFF" stroke="#6E5B7D" stroke-width="7"/>
+  <rect x="96" y="115" width="132" height="42" rx="8" fill="#EAE2F0" stroke="#A897B7" stroke-width="4"/>
+  <rect x="96" y="174" width="132" height="42" rx="8" fill="#EAE2F0" stroke="#A897B7" stroke-width="4"/>
+  <rect x="96" y="233" width="132" height="28" rx="8" fill="#EAE2F0" stroke="#A897B7" stroke-width="4"/>
+  <g fill="#9987A8"><circle cx="115" cy="136" r="5"/><circle cx="115" cy="195" r="5"/><circle cx="115" cy="247" r="5"/></g>
+  <path d="M270 180h99" fill="none" stroke="#8361A4" stroke-width="10" stroke-linecap="round"/>
+  <path d="m350 157 27 23-27 23" fill="none" stroke="#8361A4" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="293" cy="145" r="8" fill="#C5A9DA"/>
+  <circle cx="323" cy="215" r="7" fill="#D8B9E6"/>
+  <rect x="390" y="72" width="176" height="210" rx="17" fill="#FFFCFF" stroke="#3C2B4D" stroke-width="7"/>
+  <g fill="#E7D9F0" stroke="#8361A4" stroke-width="4">
+    <rect x="412" y="96" width="132" height="48" rx="9"/>
+    <rect x="412" y="158" width="132" height="48" rx="9"/>
+    <rect x="412" y="220" width="132" height="38" rx="9"/>
+  </g>
+  <g fill="#8361A4"><circle cx="433" cy="120" r="5"/><circle cx="433" cy="182" r="5"/><circle cx="433" cy="239" r="5"/></g>
+  <g stroke="#8E72A7" stroke-width="4" stroke-linecap="round"><path d="M450 120h74M450 182h74M450 239h53"/></g>
+  <circle cx="540" cy="67" r="11" fill="#C6A7D9"/>
+</svg>

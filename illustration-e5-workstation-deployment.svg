@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Déploiement d'un poste de travail</title>
+  <rect width="640" height="360" rx="28" fill="#F4EEF9"/>
+  <circle cx="523" cy="87" r="56" fill="#E8DDF1"/>
+  <path d="M58 298h524" stroke="#C6B3D5" stroke-width="4" stroke-linecap="round"/>
+  <rect x="203" y="66" width="242" height="160" rx="16" fill="#FFFCFF" stroke="#3C2B4D" stroke-width="8"/>
+  <rect x="221" y="84" width="206" height="122" rx="8" fill="#E9DFF2"/>
+  <path d="M323 227v28m-50 0h100" stroke="#3C2B4D" stroke-width="8" stroke-linecap="round"/>
+  <rect x="244" y="106" width="66" height="76" rx="9" fill="#D1BCE2"/>
+  <rect x="326" y="106" width="79" height="12" rx="6" fill="#A78ABD"/>
+  <rect x="326" y="132" width="61" height="10" rx="5" fill="#C0A9D4"/>
+  <rect x="326" y="155" width="73" height="10" rx="5" fill="#C0A9D4"/>
+  <path d="m262 146 15 15 29-34" fill="none" stroke="#654780" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="82" y="123" width="91" height="101" rx="12" fill="#FFFCFF" stroke="#8361A4" stroke-width="6"/>
+  <rect x="96" y="139" width="63" height="54" rx="6" fill="#E8DDF1"/>
+  <path d="M127 224v20m-23 0h46" stroke="#8361A4" stroke-width="6" stroke-linecap="round"/>
+  <rect x="479" y="132" width="82" height="92" rx="12" fill="#FFFCFF" stroke="#8361A4" stroke-width="6"/>
+  <rect x="491" y="145" width="58" height="56" rx="6" fill="#E8DDF1"/>
+  <path d="M520 224v20m-20 0h40" stroke="#8361A4" stroke-width="6" stroke-linecap="round"/>
+  <path d="M174 162h24m245 0h28" stroke="#A182B9" stroke-width="6" stroke-linecap="round" stroke-dasharray="3 12"/>
+  <circle cx="320" cy="282" r="9" fill="#B995D0"/>
+</svg>

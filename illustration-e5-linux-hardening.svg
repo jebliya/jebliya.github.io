@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Serveur Linux protégé par un bouclier</title>
+  <rect width="640" height="360" rx="28" fill="#F3EDF8"/>
+  <circle cx="542" cy="73" r="48" fill="#E8DDF1"/>
+  <circle cx="102" cy="278" r="62" fill="#E9DDF3"/>
+  <path d="M66 300h508" stroke="#C6B3D5" stroke-width="4" stroke-linecap="round"/>
+  <rect x="142" y="58" width="214" height="236" rx="18" fill="#FFFCFF" stroke="#3C2B4D" stroke-width="8"/>
+  <path d="M162 85h173M162 158h173M162 231h173" stroke="#D8C9E4" stroke-width="4"/>
+  <g fill="#EDE5F4" stroke="#8361A4" stroke-width="5">
+    <rect x="164" y="101" width="168" height="42" rx="9"/>
+    <rect x="164" y="174" width="168" height="42" rx="9"/>
+    <rect x="164" y="247" width="168" height="31" rx="9"/>
+  </g>
+  <g fill="#8361A4">
+    <circle cx="188" cy="122" r="6"/><circle cx="188" cy="195" r="6"/><circle cx="188" cy="262" r="6"/>
+  </g>
+  <g stroke="#8361A4" stroke-width="5" stroke-linecap="round">
+    <path d="M211 122h91M211 195h91M211 262h66"/>
+  </g>
+  <path d="M448 106 522 132v61c0 49-31 81-74 104-43-23-74-55-74-104v-61z" fill="#DCC9EB" stroke="#3C2B4D" stroke-width="8" stroke-linejoin="round"/>
+  <path d="m411 192 25 25 51-57" fill="none" stroke="#694A86" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M468 72c7-13 18-20 32-19m-27 252c15-4 26-13 35-26" fill="none" stroke="#A987C0" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="502" cy="54" r="5" fill="#A987C0"/>
+</svg>

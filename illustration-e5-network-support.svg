@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Réseau local et assistance aux utilisateurs</title>
+  <rect width="640" height="360" rx="28" fill="#F3EDF8"/>
+  <circle cx="322" cy="179" r="116" fill="#EAE1F2"/>
+  <path d="M65 298h510" stroke="#C6B3D5" stroke-width="4" stroke-linecap="round"/>
+  <g stroke="#A18BB4" stroke-width="6" stroke-linecap="round">
+    <path d="M316 171 169 89m155 76 154-76m-167 94L169 265m155-77 154 77"/>
+  </g>
+  <g fill="#FFFCFF" stroke="#8361A4" stroke-width="6">
+    <rect x="87" y="48" width="104" height="72" rx="13"/>
+    <rect x="449" y="48" width="104" height="72" rx="13"/>
+    <rect x="87" y="229" width="104" height="72" rx="13"/>
+    <rect x="449" y="229" width="104" height="72" rx="13"/>
+  </g>
+  <g fill="#B99BCF"><circle cx="111" cy="84" r="6"/><circle cx="132" cy="84" r="6"/><circle cx="153" cy="84" r="6"/>
+    <circle cx="473" cy="84" r="6"/><circle cx="494" cy="84" r="6"/><circle cx="515" cy="84" r="6"/>
+    <circle cx="111" cy="265" r="6"/><circle cx="132" cy="265" r="6"/><circle cx="153" cy="265" r="6"/>
+    <circle cx="473" cy="265" r="6"/><circle cx="494" cy="265" r="6"/><circle cx="515" cy="265" r="6"/>
+  </g>
+  <rect x="252" y="132" width="138" height="95" rx="18" fill="#8361A4" stroke="#3C2B4D" stroke-width="7"/>
+  <path d="M278 160h86m-86 23h86" stroke="#EDE5F4" stroke-width="7" stroke-linecap="round"/>
+  <g fill="#EDE5F4"><circle cx="279" cy="207" r="5"/><circle cx="298" cy="207" r="5"/><circle cx="317" cy="207" r="5"/></g>
+  <path d="M503 153c0-20 17-36 38-36s38 16 38 36v22h-16v-22c0-12-9-21-22-21s-22 9-22 21v22h-16z" fill="#D8C7E6" stroke="#3C2B4D" stroke-width="6"/>
+  <rect x="499" y="168" width="27" height="47" rx="10" fill="#F4EEF9" stroke="#3C2B4D" stroke-width="5"/>
+  <rect x="556" y="168" width="27" height="47" rx="10" fill="#F4EEF9" stroke="#3C2B4D" stroke-width="5"/>
+</svg>
